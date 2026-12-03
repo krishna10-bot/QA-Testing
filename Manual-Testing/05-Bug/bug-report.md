@@ -2,10 +2,8 @@
 
 ## 1. Project Information
 
-- Project Name: ServeIQ Nepal
 - Website: https://web.serveiqnepal.com/
 - Testing Type: Manual Testing
-- Module: Reservation Management
 - Related Test Case ID: TC32
 - Bug ID: BUG-001
 
@@ -26,12 +24,11 @@
 | Severity | Medium |
 | Priority | Medium |
 | Status | Fixed |
-| Reported By | QA Tester |
 | Environment | Web Application |
 
 ## 3. Screenshot Evidence
 
-### Screenshot 1: Invalid Phone Number in Reservation Form
+### Screenshot : Invalid Phone Number in Reservation Form
 
 ![Screenshot - Edit Reservation Form](bug.png)
 
