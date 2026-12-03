@@ -33,7 +33,7 @@
 
 ### Screenshot 1: Invalid Phone Number in Reservation Form
 
-![Screenshot - Edit Reservation Form](screenshots/BUG-001.png)
+![Screenshot - Edit Reservation Form](bug.png)
 
 **Observation:** The contact number field contains a 5-digit phone number (98123).
 
