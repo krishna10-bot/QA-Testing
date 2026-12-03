@@ -24,7 +24,7 @@
 | Severity | Medium |
 | Priority | Medium |
 | Status | Fixed |
-| Environment | Web Application |
+| Environment | Web Application(Chrome) |
 
 ## 3. Screenshot Evidence
 
