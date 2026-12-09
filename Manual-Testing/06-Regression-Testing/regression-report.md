@@ -1,4 +1,3 @@
-# Regression Testing Report – ServeIQ Nepal
 
 ## 1. Project Information
 
