@@ -188,4 +188,81 @@ x-outlet-id: <outlet-id>
 **Expected Response:**
 
 - Expected HTTP Status: `200 OK`
-- The response should contain the menu items
+- The response should contain the menu items available to the selected outlet.
+- Item details should match the information displayed in Menu Management.
+- Active/inactive item status should be returned correctly.
+
+---
+
+## 9. Retrieve Payment History
+
+**Purpose:** Retrieve payment records and verify payment details.
+
+**Method:** GET
+
+**URL:**
+```http
+https://api.serveiqnepal.com/api/billing/payments?page=1&limit=20&date=2026-12-10
+```
+
+**Headers:**
+```http
+Authorization: Bearer <token>
+x-outlet-id: <outlet-id>
+```
+
+**Expected Response:**
+
+- Expected HTTP Status: `200 OK`
+- The response should contain the available payment history.
+- Payment amount, date, and status should match the records displayed in the application.
+- Returned payment information should be accurate and complete according to the API contract.
+
+---
+
+## 10. Retrieve Subscription Details
+
+**Purpose:** Retrieve the current subscription information.
+
+**Method:** GET
+
+**URL:**
+```http
+https://api.serveiqnepal.com/api/subcriptions/my
+```
+
+**Headers:**
+```http
+Authorization: Bearer <token>
+```
+
+**Expected Response:**
+
+- Expected HTTP Status: `200 OK`
+- The response should contain the current subscription details.
+- Plan name, price, status, and validity period should match the information displayed in the Subscription section.
+
+---
+
+## 11. Retrieve Dashboard Information
+
+**Purpose:** Retrieve dashboard information and verify that it reflects application activity.
+
+**Method:** GET
+
+**URL:**
+```http
+https://api.serveiqnepal.com/api/organization
+```
+
+**Headers:**
+```http
+Authorization: Bearer <token>
+```
+
+**Expected Response:**
+
+- Expected HTTP Status: `200 OK`
+- The response should contain the dashboard data supported by the endpoint.
+- Recent orders, top-selling items, and current operations should be consistent with the application data.
+- Dashboard information should reflect completed orders and payments according to the API behaviour.
