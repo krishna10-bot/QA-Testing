@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document contains DELETE requests for manual API testing. These cover deleting menu categories, menu items, tables, and staff records. Each example includes method, URL, and headers.
+This document contains DELETE requests for manual API testing. These cover deleting menu categories, menu items, tables, and staff. Each example includes method, URL, and headers.
 
 ## Table of Contents
 
