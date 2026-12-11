@@ -7,56 +7,22 @@
 
 ## 2. Bug Details
 
-  -----------------------------------------------------------------------
-  Field                               Details
-  ----------------------------------- -----------------------------------
-  Bug Title                           System accepted an invalid support
-                                      email address
-
-  Bug Description                     The system accepted the invalid
-                                      email address `+@gmail.com` in the
-                                      Support email field instead of
-                                      validating the email format.
-
-  Module                              Organization Profile
-
-  Steps to Reproduce                  1\. Navigate to the Organization
-                                      Profile page.
-
-                                      2\. Go to the Contact & Location
-                                      section.
-
-                                      3\. Enter `+@gmail.com` in the
-                                      Support email field.
-
-                                      4\. Fill in the other required
-                                      fields.
-
-                                      5\. Click on Save organization
-                                      profile.
-
-  Expected Result                     The system should reject the
-                                      invalid email address and display
-                                      an appropriate validation message.
-                                      The organization profile should not
-                                      be saved until a valid email
-                                      address is entered.
-
-  Actual Result                       The system accepted the invalid
-                                      email address `+@gmail.com` and
-                                      allowed the organization profile to
-                                      be saved.
-
-  Severity                            Medium
-
-  Priority                            Medium
-
-  Status                              Open
-
-  Environment                         Web Application (Google Chrome,)
-                                      
-  -----------------------------------------------------------------------
-
+| Field | Details |
+|---|---|
+| Bug Title | System accepted an invalid support email address |
+| Bug Description | The system accepted the invalid email address `+@gmail.com` in the Support email field instead of validating the email format. |
+| Module | Organization Profile |
+| Steps to Reproduce | 1. Navigate to the Organization Profile page. |
+| | 2. Go to the Contact & Location section. |
+| | 3. Enter `+@gmail.com` in the Support email field. |
+| | 4. Fill in the other required fields. |
+| | 5. Click on Save organization profile. |
+| Expected Result | The system should reject the invalid email address and display an appropriate validation message. The organization profile should not be saved until a valid email address is entered. |
+| Actual Result | The system accepted the invalid email address `+@gmail.com` and allowed the organization profile to be saved. |
+| Severity | Medium |
+| Priority | Medium |
+| Status | Open |
+| Environment | Web Application (Google Chrome) |
 ## 3. Screenshot Evidence
 
 ### Screenshot: Invalid Email Address Accepted in Organization Profile
