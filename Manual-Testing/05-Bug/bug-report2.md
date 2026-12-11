@@ -30,8 +30,7 @@
 ![Screenshot - Invalid Support Email Accepted](bug2.png)
 
 **Observation:** The Support email field contains the invalid email
-address `+@gmail.com`, and the Save organization profile button is
-available.
+address `+@gmail.com`.
 
 ## 4. Retesting Details
 
