@@ -58,7 +58,7 @@ API testing is performed to verify communication between the application and its
 Activities include:
 
 - API Endpoint Testing
-- HTTP Methods Testing (GET, POST, PUT, PATCH, DELETE)
+- HTTP Methods Testing (GET, POST, PATCH, DELETE)
 - Request and Response Validation
 - Status Code Verification
 - Authentication Testing
