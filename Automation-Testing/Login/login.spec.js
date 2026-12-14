@@ -8,11 +8,11 @@ test("my trial", async ({ page }) => {
 
     // Enter email
     await page.getByRole("textbox", { name: "Email address" })
-        .fill("kchaulagai62@gmail.com");
+        .fill("example@gmail.com");
 
     // Enter password
     await page.getByRole("textbox", { name: "Password" })
-        .fill("Krishna@#1234");
+        .fill("example1234");
 
     // Click Sign in button
     await page.getByRole("button", { name: "Sign in", exact: true })
