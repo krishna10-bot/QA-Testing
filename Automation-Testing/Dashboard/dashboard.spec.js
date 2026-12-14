@@ -12,7 +12,7 @@ test('Verify ServeIQ Dashboard', async ({ page }) => {
 
     // Enter Password
     await page.getByRole('textbox', { name: 'Password' })
-        .fill('1234');
+        .fill('example1234');
 
     // Click Sign In
     await page.getByRole('button', { name: 'Sign in', exact: true })
