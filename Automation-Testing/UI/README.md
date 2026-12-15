@@ -30,7 +30,6 @@ To verify that the Login Page UI elements are properly displayed and visible to 
 ## Test Execution
 
 **Command:**
-
 ```bash
 npx playwright test loginPageUI.spec.js
 ```
