@@ -1,16 +1,19 @@
 import { test, expect } from '@playwright/test';
 
 test('test', async ({ page }) => {
+
   await page.goto('https://web.serveiqnepal.com/login');
 
    await page.getByRole("textbox", { name: "Email address" })
-        .fill("example@gmail.com");
+        .fill("kchaulagai62@gmail.com");
 
     await page.getByRole("textbox", { name: "Password" })
-        .fill("example1234");
+        .fill("Krishna@#1234");
 
     await page.getByRole("button", { name: "Sign in", exact: true })
         .click();
+
+   await expect(page).toHaveURL('https://web.serveiqnepal.com/');
 
   await page.getByRole('button', { name: 'New order' })
         .click();
@@ -29,5 +32,5 @@ test('test', async ({ page }) => {
 
   await page.getByRole('button', { name: 'Place order & print KOT' })
         .click();
-    
+
 });
