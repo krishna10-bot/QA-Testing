@@ -5,10 +5,10 @@ test('test', async ({ page }) => {
   await page.goto('https://web.serveiqnepal.com/login');
 
    await page.getByRole("textbox", { name: "Email address" })
-        .fill("kchaulagai62@gmail.com");
+        .fill("example@gmail.com");
 
     await page.getByRole("textbox", { name: "Password" })
-        .fill("Krishna@#1234");
+        .fill("example1234");
 
     await page.getByRole("button", { name: "Sign in", exact: true })
         .click();
