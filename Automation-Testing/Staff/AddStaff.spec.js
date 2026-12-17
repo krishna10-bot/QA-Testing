@@ -18,9 +18,7 @@ test('Add new staff', async ({ page }) => {
   await page.getByRole('button', { name: 'Add staff member' }).click();
 
   await expect(
-    page.getByText("manish adhikari",{expect:true})
+    page.getByText("manish adhikari", { exact: true })
               )
               .toBeVisible();
-    await page.waitForTimeout(5000);
-
 });
