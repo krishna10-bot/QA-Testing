@@ -44,7 +44,7 @@ npx playwright test Automation-Testing/Items/items.spec.js
 - Email and password should be entered automatically.
 - Sign in should be successful.
 - User should be redirected to the Dashboard page.
-- P Pravidhi outlet should be selected.
+- Pravidhi outlet should be selected.
 - Items page should open successfully.
 - Item creation form should open.
 - Item name and base price should be entered automatically.
