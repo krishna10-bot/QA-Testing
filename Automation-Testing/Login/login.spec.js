@@ -1,7 +1,7 @@
 
 import { test, expect } from "@playwright/test";
 
-test("my trial", async ({ page }) => {
+test("Verify Login Page", async ({ page }) => {
 
     // Website navigation
     await page.goto("https://web.serveiqnepal.com/login");
