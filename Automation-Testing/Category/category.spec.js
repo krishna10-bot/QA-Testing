@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('test', async ({ page }) => {
+test('Add new category', async ({ page }) => {
   await page.goto('https://web.serveiqnepal.com/login');
 
   await page.getByRole('textbox', { name: 'Email address' }).fill('kchaulagai62@gmail.com');
@@ -24,3 +24,4 @@ test('test', async ({ page }) => {
           )
           .toBeVisible();
 });
+
